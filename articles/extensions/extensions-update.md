@@ -36,6 +36,17 @@ Help separati:
 
 ![Elenco aggiornamenti estensioni](../../../it/images/extensions/extensions-update/01-update-list.png)
 
+## Aggiornamenti di sicurezza
+
+Da Joomla 5.4.9 e 6.2, un'etichetta sotto il nome mostra che un aggiornamento corregge un problema di sicurezza e quanto è grave il problema:
+
+- **Critical** (critico) o **High** (alto): un'etichetta rossa. Installa l'aggiornamento il prima possibile.
+- **Medium** (medio) o **Basso**: un'etichetta arancione.
+
+L'etichetta mostra il problema più grave corretto dopo la versione che hai installato. Può essere un problema corretto in una versione precedente a quella ora disponibile.
+
+Queste informazioni sono fornite dallo sviluppatore dell'estensione. Anche un aggiornamento senza etichetta può correggere un problema di sicurezza.
+
 ## Consigli
 
 - Solo le estensioni che supportano il sistema di aggiornamento di Joomla! saranno elencate

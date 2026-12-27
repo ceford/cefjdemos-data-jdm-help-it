@@ -63,6 +63,12 @@ il simbolo Plus, collega al modulo per creare un nuovo elemento.
   La pagina di configurazione globale contiene parametri che influenzano l'intero sito Joomla. 
   Questo rende la Configurazione Globale forse una delle aree più importanti nel Backend di Joomla. Qui è possibile modificare molte opzioni, inclusa ma non limitata a Fuso Orario, Lingua, Configurazione del Server, Impostazioni della Sessione e Meta Data.
 
+#### Pannello delle notifiche
+
+Mostra se qualcosa richiede la tua attenzione, come aggiornamenti, override modificati o richieste di privacy urgenti. Il verde significa che va tutto bene. L'arancione o il rosso significa che dovresti controllare: seleziona la notifica per andare alla pagina giusta.
+
+La notifica delle estensioni è rossa quando ci sono aggiornamenti. Da Joomla 5.4.9 e 6.2 indica anche il nome di ogni estensione che ha un aggiornamento di sicurezza. Installa prima quegli aggiornamenti.
+
 ## Suggerimenti
 
 Accesso da altre pagine: selezionare il logo di Joomla.

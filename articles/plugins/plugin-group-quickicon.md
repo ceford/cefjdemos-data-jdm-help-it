@@ -9,7 +9,7 @@
 
 ## Descrizione del Gruppo
 
-Le Icone Veloci appaiono in pannelli nella Dashboard Home per fornire un facile accesso visivo alle funzionalità di Joomla come alternativa all'utilizzo dei Menu dell'Amministratore. Alcune delle Icone Veloci ottengono informazioni aggiuntive dopo la visualizzazione iniziale. I plugin vengono utilizzati per ottenere tali informazioni aggiuntive. Ad esempio, questo è il pannello dei Controlli degli Aggiornamenti che mostra che sono disponibili due aggiornamenti delle Estensioni.
+Le Icone Veloci appaiono in pannelli nella Dashboard Home per fornire un facile accesso visivo alle funzionalità di Joomla come alternativa all'utilizzo dei Menu dell'Amministratore. Alcune delle Icone Veloci ottengono informazioni aggiuntive dopo la visualizzazione iniziale. I plugin vengono utilizzati per ottenere tali informazioni aggiuntive. Ad esempio, questo è il pannello delle Notifiche che mostra che sono disponibili tre aggiornamenti delle estensioni, due dei quali di sicurezza.
 
 ![Pannello dei controlli degli aggiornamenti della dashboard Home](../../../it/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ Se osservi attentamente il caricamento o ricaricamento della pagina, vedrai che 
 ### Icona Veloce - Notifica Aggiornamenti Estensioni Joomla!
 
 Controlla gli aggiornamenti delle estensioni di terze parti installate e ti avvisa quando visiti la pagina della Dashboard Home.
+
+Da Joomla 5.4.9 e 6.2, la notifica indica anche il nome di ogni estensione che ha un aggiornamento di sicurezza.
 
 - **Gruppo** Il gruppo di questo plugin (questo valore viene confrontato con il gruppo utilizzato nei moduli delle Icone Veloci per iniettare le icone).
 
